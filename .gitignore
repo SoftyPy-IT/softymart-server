@@ -10,7 +10,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment files
-.env
 .env.*          # যদি একাধিক environment থাকে যেমন .env.dev, .env.prod
 
 # Build outputs
@@ -33,9 +32,9 @@ docker-compose.override.yml
 Thumbs.db
 
 # IDE-specific files
-.vscode/
 .idea/
 
 # Cache
 .cache
 .tmp
+config.bat
